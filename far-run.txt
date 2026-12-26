@@ -1,0 +1,2 @@
+Sound law checked at 18 anchors. U at Q=16 [-1e+0 +/- 0.687]
+Certified boxes 6061 lower bound [0.050219790250329261209078287658850206382 +/- 2.77e-40]
